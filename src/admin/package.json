@@ -1,0 +1,27 @@
+{
+  "name": "multi-tenant-admin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "max dev",
+    "build": "max build",
+    "typecheck": "tsc --noEmit",
+    "gen:api": "openapi-typescript ./openapi.json -o ./src/services/api.schema.d.ts"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.1.1",
+    "@ant-design/pro-components": "^3.0.0",
+    "@umijs/max": "^4.7.50",
+    "antd": "^6.7.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "openapi-typescript": "^7.13.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}

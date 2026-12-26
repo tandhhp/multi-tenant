@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\backend\Modules\Tenancy\MultiTenant.Modules.Tenancy.Domain\MultiTenant.Modules.Tenancy.Domain.csproj" />
+    <ProjectReference Include="..\..\src\backend\Modules\Tenancy\MultiTenant.Modules.Tenancy.Application\MultiTenant.Modules.Tenancy.Application.csproj" />
+    <ProjectReference Include="..\..\src\backend\Modules\Identity\MultiTenant.Modules.Identity.Domain\MultiTenant.Modules.Identity.Domain.csproj" />
+    <ProjectReference Include="..\..\src\backend\Modules\Identity\MultiTenant.Modules.Identity.Application\MultiTenant.Modules.Identity.Application.csproj" />
+    <ProjectReference Include="..\..\src\backend\BuildingBlocks\MultiTenant.BuildingBlocks.Application\MultiTenant.BuildingBlocks.Application.csproj" />
+    <ProjectReference Include="..\..\src\backend\BuildingBlocks\MultiTenant.BuildingBlocks.Infrastructure\MultiTenant.BuildingBlocks.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\backend\Modules\Identity\MultiTenant.Modules.Identity.Infrastructure\MultiTenant.Modules.Identity.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
